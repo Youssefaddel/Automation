@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"This test verifies valid user registration","11252","RegTest","AutomationSuite","Sun Aug 03 04:05:10 EEST 2025","passed","Sun Aug 03 04:05:22 EEST 2025","RegisterScript","RegisterTests","RegisterScript","RegTest"
